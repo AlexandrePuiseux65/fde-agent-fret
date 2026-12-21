@@ -1,0 +1,1002 @@
+[
+    {
+        "booking_id": 358309,
+        "shipper": "Aer Lingus",
+        "origin": "HEL",
+        "destination": "LIS",
+        "category": "Pharmaceuticals & Healthcare",
+        "product": "Temperature-controlled drugs",
+        "weight": 869,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 705458,
+        "shipper": "Brussels Airlines",
+        "origin": "VIE",
+        "destination": "DUB",
+        "category": "E-Commerce & Mail",
+        "product": "Consumer goods",
+        "weight": 1439,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 933513,
+        "shipper": "Turkish Airlines",
+        "origin": "FRA",
+        "destination": "CDG",
+        "category": "Perishables & Food",
+        "product": "Fresh fruits and vegetables",
+        "weight": 1168,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 718230,
+        "shipper": "Austrian Airlines",
+        "origin": "MAD",
+        "destination": "ZRH",
+        "category": "Special Cargo",
+        "product": "Musical instruments",
+        "weight": 995,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 710208,
+        "shipper": "British Airways",
+        "origin": "LHR",
+        "destination": "MUC",
+        "category": "Pharmaceuticals & Healthcare",
+        "product": "Temperature-controlled drugs",
+        "weight": 2017,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 530760,
+        "shipper": "Ryanair",
+        "origin": "DUB",
+        "destination": "BRU",
+        "category": "Special Cargo",
+        "product": "Musical instruments",
+        "weight": 2310,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 495419,
+        "shipper": "TAP Air Portugal",
+        "origin": "OSL",
+        "destination": "AMS",
+        "category": "Automotive & Aerospace",
+        "product": "Engine parts",
+        "weight": 2003,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 489633,
+        "shipper": "TAP Air Portugal",
+        "origin": "LHR",
+        "destination": "CDG",
+        "category": "Fashion & Luxury",
+        "product": "Fine jewelry",
+        "weight": 1225,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 742884,
+        "shipper": "Pegasus Airlines",
+        "origin": "IST",
+        "destination": "ZRH",
+        "category": "Industrial & Machinery",
+        "product": "Precision tools",
+        "weight": 1963,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 500687,
+        "shipper": "Ryanair",
+        "origin": "BCN",
+        "destination": "ZRH",
+        "category": "Fashion & Luxury",
+        "product": "Watches",
+        "weight": 2092,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 162138,
+        "shipper": "Austrian Airlines",
+        "origin": "LHR",
+        "destination": "FCO",
+        "category": "Automotive & Aerospace",
+        "product": "High-performance tires",
+        "weight": 2030,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 381388,
+        "shipper": "Air Europa",
+        "origin": "WAW",
+        "destination": "FRA",
+        "category": "Electronics & High-Tech",
+        "product": "Smartphones",
+        "weight": 844,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 687120,
+        "shipper": "Ryanair",
+        "origin": "WAW",
+        "destination": "MAD",
+        "category": "Electronics & High-Tech",
+        "product": "Laptops",
+        "weight": 2443,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 918078,
+        "shipper": "SWISS",
+        "origin": "FRA",
+        "destination": "LGW",
+        "category": "Perishables & Food",
+        "product": "Cheese and dairy products",
+        "weight": 528,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 351643,
+        "shipper": "LOT Polish Airlines",
+        "origin": "DUB",
+        "destination": "AMS",
+        "category": "Special Cargo",
+        "product": "Fine art and antiques",
+        "weight": 534,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 409854,
+        "shipper": "Vueling",
+        "origin": "LIS",
+        "destination": "MUC",
+        "category": "E-Commerce & Mail",
+        "product": "Printed documents",
+        "weight": 939,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 633250,
+        "shipper": "Lufthansa",
+        "origin": "ATH",
+        "destination": "FRA",
+        "category": "Automotive & Aerospace",
+        "product": "High-performance tires",
+        "weight": 1759,
+        "status": "Ready"
+    },
+    {
+        "booking_id": 652788,
+        "shipper": "TAP Air Portugal",
+        "origin": "MXP",
+        "destination": "CDG",
+        "category": "Fashion & Luxury",
+        "product": "Perfumes and cosmetics",
+        "weight": 683,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 390544,
+        "shipper": "SWISS",
+        "origin": "MAD",
+        "destination": "ZRH",
+        "category": "Pharmaceuticals & Healthcare",
+        "product": "Temperature-controlled drugs",
+        "weight": 1568,
+        "status": "Ready"
+    },
+    {
+        "booking_id": 374136,
+        "shipper": "SAS",
+        "origin": "FRA",
+        "destination": "IST",
+        "category": "E-Commerce & Mail",
+        "product": "Postal mail",
+        "weight": 694,
+        "status": "Ready"
+    },
+    {
+        "booking_id": 605385,
+        "shipper": "Air France",
+        "origin": "LIS",
+        "destination": "BRU",
+        "category": "Electronics & High-Tech",
+        "product": "Electronic components",
+        "weight": 2073,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 274181,
+        "shipper": "easyJet",
+        "origin": "LGW",
+        "destination": "DUB",
+        "category": "Automotive & Aerospace",
+        "product": "Automotive spare parts",
+        "weight": 1837,
+        "status": "Ready"
+    },
+    {
+        "booking_id": 932693,
+        "shipper": "Lufthansa",
+        "origin": "CPH",
+        "destination": "LGW",
+        "category": "Industrial & Machinery",
+        "product": "Manufacturing spare parts",
+        "weight": 2134,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 435829,
+        "shipper": "Austrian Airlines",
+        "origin": "CPH",
+        "destination": "CDG",
+        "category": "E-Commerce & Mail",
+        "product": "Express parcels",
+        "weight": 988,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 653663,
+        "shipper": "LOT Polish Airlines",
+        "origin": "LIS",
+        "destination": "AMS",
+        "category": "E-Commerce & Mail",
+        "product": "Printed documents",
+        "weight": 1865,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 557799,
+        "shipper": "Finnair",
+        "origin": "CDG",
+        "destination": "ATH",
+        "category": "Electronics & High-Tech",
+        "product": "Semiconductors",
+        "weight": 1805,
+        "status": "Ready"
+    },
+    {
+        "booking_id": 862232,
+        "shipper": "ITA Airways",
+        "origin": "VIE",
+        "destination": "MXP",
+        "category": "Electronics & High-Tech",
+        "product": "Electronic components",
+        "weight": 1477,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 288460,
+        "shipper": "ITA Airways",
+        "origin": "BRU",
+        "destination": "MUC",
+        "category": "E-Commerce & Mail",
+        "product": "Printed documents",
+        "weight": 611,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 402644,
+        "shipper": "Vueling",
+        "origin": "OSL",
+        "destination": "DUB",
+        "category": "Pharmaceuticals & Healthcare",
+        "product": "Surgical instruments",
+        "weight": 1138,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 821227,
+        "shipper": "Brussels Airlines",
+        "origin": "LGW",
+        "destination": "OSL",
+        "category": "Perishables & Food",
+        "product": "Cheese and dairy products",
+        "weight": 1858,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 378923,
+        "shipper": "Iberia",
+        "origin": "AMS",
+        "destination": "VIE",
+        "category": "E-Commerce & Mail",
+        "product": "Postal mail",
+        "weight": 2079,
+        "status": "Ready"
+    },
+    {
+        "booking_id": 804969,
+        "shipper": "Wizz Air",
+        "origin": "FRA",
+        "destination": "IST",
+        "category": "Perishables & Food",
+        "product": "Fresh seafood",
+        "weight": 2464,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 333410,
+        "shipper": "Aegean Airlines",
+        "origin": "MUC",
+        "destination": "VIE",
+        "category": "Fashion & Luxury",
+        "product": "Luxury leather goods",
+        "weight": 2034,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 696306,
+        "shipper": "ITA Airways",
+        "origin": "BRU",
+        "destination": "VIE",
+        "category": "Electronics & High-Tech",
+        "product": "Laptops",
+        "weight": 2284,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 420397,
+        "shipper": "LOT Polish Airlines",
+        "origin": "HEL",
+        "destination": "VIE",
+        "category": "Perishables & Food",
+        "product": "Cheese and dairy products",
+        "weight": 1154,
+        "status": "Ready"
+    },
+    {
+        "booking_id": 862944,
+        "shipper": "Austrian Airlines",
+        "origin": "LIS",
+        "destination": "LHR",
+        "category": "E-Commerce & Mail",
+        "product": "Consumer goods",
+        "weight": 2202,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 772592,
+        "shipper": "SAS",
+        "origin": "CDG",
+        "destination": "VIE",
+        "category": "Industrial & Machinery",
+        "product": "Precision tools",
+        "weight": 1516,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 902710,
+        "shipper": "Finnair",
+        "origin": "FRA",
+        "destination": "CDG",
+        "category": "E-Commerce & Mail",
+        "product": "Printed documents",
+        "weight": 559,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 405039,
+        "shipper": "KLM",
+        "origin": "MUC",
+        "destination": "DUB",
+        "category": "E-Commerce & Mail",
+        "product": "Printed documents",
+        "weight": 1881,
+        "status": "Ready"
+    },
+    {
+        "booking_id": 644980,
+        "shipper": "Iberia",
+        "origin": "DUB",
+        "destination": "HEL",
+        "category": "Pharmaceuticals & Healthcare",
+        "product": "Vaccines",
+        "weight": 2325,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 418635,
+        "shipper": "LOT Polish Airlines",
+        "origin": "ATH",
+        "destination": "BRU",
+        "category": "Fashion & Luxury",
+        "product": "Luxury leather goods",
+        "weight": 2131,
+        "status": "Ready"
+    },
+    {
+        "booking_id": 626439,
+        "shipper": "Ryanair",
+        "origin": "CPH",
+        "destination": "FRA",
+        "category": "Fashion & Luxury",
+        "product": "Watches",
+        "weight": 1206,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 355699,
+        "shipper": "Aer Lingus",
+        "origin": "CDG",
+        "destination": "LHR",
+        "category": "Electronics & High-Tech",
+        "product": "Servers and networking gear",
+        "weight": 1839,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 302866,
+        "shipper": "Norwegian Air Shuttle",
+        "origin": "WAW",
+        "destination": "LIS",
+        "category": "Fashion & Luxury",
+        "product": "Watches",
+        "weight": 2117,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 309110,
+        "shipper": "Iberia",
+        "origin": "MAD",
+        "destination": "FCO",
+        "category": "Automotive & Aerospace",
+        "product": "Automotive spare parts",
+        "weight": 635,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 784256,
+        "shipper": "Brussels Airlines",
+        "origin": "BCN",
+        "destination": "LIS",
+        "category": "Special Cargo",
+        "product": "Fine art and antiques",
+        "weight": 1373,
+        "status": "Ready"
+    },
+    {
+        "booking_id": 347960,
+        "shipper": "Air France",
+        "origin": "BCN",
+        "destination": "MXP",
+        "category": "Perishables & Food",
+        "product": "Cheese and dairy products",
+        "weight": 814,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 851852,
+        "shipper": "Lufthansa",
+        "origin": "ZRH",
+        "destination": "LGW",
+        "category": "Electronics & High-Tech",
+        "product": "Smartphones",
+        "weight": 1258,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 515171,
+        "shipper": "British Airways",
+        "origin": "FRA",
+        "destination": "WAW",
+        "category": "Perishables & Food",
+        "product": "Cut flowers",
+        "weight": 1196,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 601012,
+        "shipper": "Aer Lingus",
+        "origin": "VIE",
+        "destination": "LGW",
+        "category": "Perishables & Food",
+        "product": "Chilled meat",
+        "weight": 949,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 613645,
+        "shipper": "TAP Air Portugal",
+        "origin": "MUC",
+        "destination": "MXP",
+        "category": "Fashion & Luxury",
+        "product": "Perfumes and cosmetics",
+        "weight": 1571,
+        "status": "Ready"
+    },
+    {
+        "booking_id": 869882,
+        "shipper": "Eurowings",
+        "origin": "ZRH",
+        "destination": "WAW",
+        "category": "Fashion & Luxury",
+        "product": "Fine jewelry",
+        "weight": 2029,
+        "status": "Ready"
+    },
+    {
+        "booking_id": 347082,
+        "shipper": "Norwegian Air Shuttle",
+        "origin": "AMS",
+        "destination": "LGW",
+        "category": "Industrial & Machinery",
+        "product": "Energy sector equipment",
+        "weight": 1133,
+        "status": "Ready"
+    },
+    {
+        "booking_id": 818175,
+        "shipper": "Vueling",
+        "origin": "MAD",
+        "destination": "FCO",
+        "category": "E-Commerce & Mail",
+        "product": "Consumer goods",
+        "weight": 1194,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 301531,
+        "shipper": "Air Europa",
+        "origin": "MUC",
+        "destination": "OSL",
+        "category": "Special Cargo",
+        "product": "Live animals",
+        "weight": 2289,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 802111,
+        "shipper": "Wizz Air",
+        "origin": "AMS",
+        "destination": "MAD",
+        "category": "Perishables & Food",
+        "product": "Chilled meat",
+        "weight": 1480,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 977354,
+        "shipper": "Finnair",
+        "origin": "BRU",
+        "destination": "LHR",
+        "category": "Industrial & Machinery",
+        "product": "Precision tools",
+        "weight": 1838,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 521838,
+        "shipper": "Wizz Air",
+        "origin": "FRA",
+        "destination": "WAW",
+        "category": "Industrial & Machinery",
+        "product": "Precision tools",
+        "weight": 2005,
+        "status": "Ready"
+    },
+    {
+        "booking_id": 472896,
+        "shipper": "Air Europa",
+        "origin": "DUB",
+        "destination": "MUC",
+        "category": "E-Commerce & Mail",
+        "product": "Postal mail",
+        "weight": 1374,
+        "status": "Ready"
+    },
+    {
+        "booking_id": 460006,
+        "shipper": "Lufthansa",
+        "origin": "MXP",
+        "destination": "BCN",
+        "category": "Fashion & Luxury",
+        "product": "Ready-to-wear apparel",
+        "weight": 1998,
+        "status": "Ready"
+    },
+    {
+        "booking_id": 545465,
+        "shipper": "Ryanair",
+        "origin": "OSL",
+        "destination": "MUC",
+        "category": "Perishables & Food",
+        "product": "Cheese and dairy products",
+        "weight": 745,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 519824,
+        "shipper": "Brussels Airlines",
+        "origin": "CDG",
+        "destination": "IST",
+        "category": "Perishables & Food",
+        "product": "Chilled meat",
+        "weight": 1823,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 695639,
+        "shipper": "SWISS",
+        "origin": "LGW",
+        "destination": "HEL",
+        "category": "Fashion & Luxury",
+        "product": "Luxury leather goods",
+        "weight": 1611,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 708840,
+        "shipper": "Wizz Air",
+        "origin": "IST",
+        "destination": "AMS",
+        "category": "Industrial & Machinery",
+        "product": "Energy sector equipment",
+        "weight": 2397,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 671275,
+        "shipper": "Pegasus Airlines",
+        "origin": "BCN",
+        "destination": "MUC",
+        "category": "Perishables & Food",
+        "product": "Chilled meat",
+        "weight": 1047,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 313512,
+        "shipper": "Vueling",
+        "origin": "BRU",
+        "destination": "ZRH",
+        "category": "Electronics & High-Tech",
+        "product": "Servers and networking gear",
+        "weight": 2072,
+        "status": "Ready"
+    },
+    {
+        "booking_id": 726645,
+        "shipper": "ITA Airways",
+        "origin": "FRA",
+        "destination": "MAD",
+        "category": "Special Cargo",
+        "product": "Musical instruments",
+        "weight": 824,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 747197,
+        "shipper": "Eurowings",
+        "origin": "OSL",
+        "destination": "BCN",
+        "category": "Perishables & Food",
+        "product": "Cheese and dairy products",
+        "weight": 758,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 710059,
+        "shipper": "Wizz Air",
+        "origin": "IST",
+        "destination": "ZRH",
+        "category": "Electronics & High-Tech",
+        "product": "Laptops",
+        "weight": 1526,
+        "status": "Ready"
+    },
+    {
+        "booking_id": 183546,
+        "shipper": "Aer Lingus",
+        "origin": "LHR",
+        "destination": "MXP",
+        "category": "Electronics & High-Tech",
+        "product": "Electronic components",
+        "weight": 1202,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 250490,
+        "shipper": "Aegean Airlines",
+        "origin": "MUC",
+        "destination": "LHR",
+        "category": "Fashion & Luxury",
+        "product": "Watches",
+        "weight": 1246,
+        "status": "Ready"
+    },
+    {
+        "booking_id": 544319,
+        "shipper": "Iberia",
+        "origin": "WAW",
+        "destination": "OSL",
+        "category": "Industrial & Machinery",
+        "product": "Pumps and valves",
+        "weight": 1229,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 350064,
+        "shipper": "SAS",
+        "origin": "LGW",
+        "destination": "DUB",
+        "category": "Industrial & Machinery",
+        "product": "Energy sector equipment",
+        "weight": 846,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 777414,
+        "shipper": "Turkish Airlines",
+        "origin": "MUC",
+        "destination": "VIE",
+        "category": "Perishables & Food",
+        "product": "Fresh seafood",
+        "weight": 2191,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 177064,
+        "shipper": "Wizz Air",
+        "origin": "IST",
+        "destination": "LIS",
+        "category": "Automotive & Aerospace",
+        "product": "Aircraft components",
+        "weight": 1419,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 276097,
+        "shipper": "Eurowings",
+        "origin": "AMS",
+        "destination": "ZRH",
+        "category": "Automotive & Aerospace",
+        "product": "Automotive spare parts",
+        "weight": 908,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 686492,
+        "shipper": "Norwegian Air Shuttle",
+        "origin": "ZRH",
+        "destination": "WAW",
+        "category": "Pharmaceuticals & Healthcare",
+        "product": "Surgical instruments",
+        "weight": 2107,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 398722,
+        "shipper": "Finnair",
+        "origin": "VIE",
+        "destination": "LHR",
+        "category": "Pharmaceuticals & Healthcare",
+        "product": "Vaccines",
+        "weight": 1115,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 942108,
+        "shipper": "Austrian Airlines",
+        "origin": "ATH",
+        "destination": "MUC",
+        "category": "Industrial & Machinery",
+        "product": "Pumps and valves",
+        "weight": 589,
+        "status": "Ready"
+    },
+    {
+        "booking_id": 271175,
+        "shipper": "Iberia",
+        "origin": "LIS",
+        "destination": "CPH",
+        "category": "E-Commerce & Mail",
+        "product": "Express parcels",
+        "weight": 1872,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 879966,
+        "shipper": "Ryanair",
+        "origin": "LIS",
+        "destination": "WAW",
+        "category": "Electronics & High-Tech",
+        "product": "Laptops",
+        "weight": 613,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 436556,
+        "shipper": "Eurowings",
+        "origin": "MUC",
+        "destination": "AMS",
+        "category": "Perishables & Food",
+        "product": "Cheese and dairy products",
+        "weight": 1023,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 865889,
+        "shipper": "Wizz Air",
+        "origin": "AMS",
+        "destination": "ZRH",
+        "category": "Industrial & Machinery",
+        "product": "Precision tools",
+        "weight": 2139,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 574969,
+        "shipper": "Eurowings",
+        "origin": "CDG",
+        "destination": "AMS",
+        "category": "Industrial & Machinery",
+        "product": "Precision tools",
+        "weight": 697,
+        "status": "Ready"
+    },
+    {
+        "booking_id": 384006,
+        "shipper": "Lufthansa",
+        "origin": "ATH",
+        "destination": "DUB",
+        "category": "Automotive & Aerospace",
+        "product": "Sensors and actuators",
+        "weight": 820,
+        "status": "Ready"
+    },
+    {
+        "booking_id": 621029,
+        "shipper": "Air France",
+        "origin": "MXP",
+        "destination": "AMS",
+        "category": "Industrial & Machinery",
+        "product": "Manufacturing spare parts",
+        "weight": 1669,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 478919,
+        "shipper": "Iberia",
+        "origin": "LGW",
+        "destination": "LIS",
+        "category": "Special Cargo",
+        "product": "Fine art and antiques",
+        "weight": 1059,
+        "status": "Ready"
+    },
+    {
+        "booking_id": 249308,
+        "shipper": "easyJet",
+        "origin": "LHR",
+        "destination": "BCN",
+        "category": "Pharmaceuticals & Healthcare",
+        "product": "Biological samples",
+        "weight": 2289,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 264674,
+        "shipper": "British Airways",
+        "origin": "FCO",
+        "destination": "DUB",
+        "category": "Pharmaceuticals & Healthcare",
+        "product": "Medical devices",
+        "weight": 2083,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 511349,
+        "shipper": "ITA Airways",
+        "origin": "DUB",
+        "destination": "ZRH",
+        "category": "Industrial & Machinery",
+        "product": "Energy sector equipment",
+        "weight": 1816,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 706000,
+        "shipper": "Air Europa",
+        "origin": "FCO",
+        "destination": "BCN",
+        "category": "Electronics & High-Tech",
+        "product": "Laptops",
+        "weight": 1471,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 896366,
+        "shipper": "Aegean Airlines",
+        "origin": "BCN",
+        "destination": "DUB",
+        "category": "Fashion & Luxury",
+        "product": "Fine jewelry",
+        "weight": 1623,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 115146,
+        "shipper": "Air France",
+        "origin": "HEL",
+        "destination": "BCN",
+        "category": "Perishables & Food",
+        "product": "Cheese and dairy products",
+        "weight": 1605,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 147446,
+        "shipper": "Norwegian Air Shuttle",
+        "origin": "DUB",
+        "destination": "MUC",
+        "category": "Industrial & Machinery",
+        "product": "Pumps and valves",
+        "weight": 1686,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 700936,
+        "shipper": "SAS",
+        "origin": "HEL",
+        "destination": "IST",
+        "category": "Electronics & High-Tech",
+        "product": "Servers and networking gear",
+        "weight": 628,
+        "status": "N/A"
+    },
+    {
+        "booking_id": 589170,
+        "shipper": "Wizz Air",
+        "origin": "MXP",
+        "destination": "WAW",
+        "category": "Electronics & High-Tech",
+        "product": "Optical lenses",
+        "weight": 2434,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 943568,
+        "shipper": "ITA Airways",
+        "origin": "MXP",
+        "destination": "LGW",
+        "category": "Automotive & Aerospace",
+        "product": "Engine parts",
+        "weight": 2090,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 357154,
+        "shipper": "Air Europa",
+        "origin": "BRU",
+        "destination": "MXP",
+        "category": "Automotive & Aerospace",
+        "product": "Aircraft components",
+        "weight": 2070,
+        "status": "Not_Ready"
+    },
+    {
+        "booking_id": 177000,
+        "shipper": "LOT Polish Airlines",
+        "origin": "ATH",
+        "destination": "LIS",
+        "category": "Pharmaceuticals & Healthcare",
+        "product": "Medical devices",
+        "weight": 1165,
+        "status": "Ready"
+    },
+    {
+        "booking_id": 831791,
+        "shipper": "Finnair",
+        "origin": "VIE",
+        "destination": "CPH",
+        "category": "Special Cargo",
+        "product": "Fine art and antiques",
+        "weight": 996,
+        "status": "Ready"
+    }
+]
