@@ -1,502 +1,602 @@
 [
     {
         "email_id": 0,
-        "text": "Hello, could you quote 1547 kg from ATH to HEL?",
+        "booking_id": null,
+        "text": "Hello, could you quote 718 kg from ZRH to ATH?",
         "expected_action": "quote_request"
     },
     {
         "email_id": 1,
-        "text": "Booking 12802 from MUC to LHR arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
+        "booking_id": null,
+        "text": "Hello, could you quote 1235 kg from ZRH to WAW?",
+        "expected_action": "quote_request"
     },
     {
         "email_id": 2,
-        "text": "Booking 12792 from HEL to AMS arrived with a damaged pallet. Please advise.",
+        "booking_id": 934794,
+        "text": "Booking 934794 from LGW to HEL arrived with a damaged pallet. Please advise.",
         "expected_action": "claim"
     },
     {
         "email_id": 3,
-        "text": "Please update booking 12796: new weight 709 kg, same route CPH to LHR.",
-        "expected_action": "booking_change"
+        "booking_id": 482364,
+        "text": "Booking 482364 from ZRH to MUC arrived with a damaged pallet. Please advise.",
+        "expected_action": "claim"
     },
     {
         "email_id": 4,
-        "text": "Booking 12799 from BRU to ZRH arrived with a damaged pallet. Please advise.",
+        "booking_id": 645175,
+        "text": "Booking 645175 from IST to OSL arrived with a damaged pallet. Please advise.",
         "expected_action": "claim"
     },
     {
         "email_id": 5,
-        "text": "Hello, could you quote 721 kg from OSL to VIE?",
-        "expected_action": "quote_request"
+        "booking_id": 582662,
+        "text": "Please update booking 582662: new weight 948 kg, same route FCO to OSL.",
+        "expected_action": "booking_change"
     },
     {
         "email_id": 6,
-        "text": "Hello, could you quote 1078 kg from OSL to HEL?",
-        "expected_action": "quote_request"
+        "booking_id": 950132,
+        "text": "Booking 950132 from BCN to OSL arrived with a damaged pallet. Please advise.",
+        "expected_action": "claim"
     },
     {
         "email_id": 7,
-        "text": "Hello, could you quote 2372 kg from MAD to MUC?",
-        "expected_action": "quote_request"
+        "booking_id": 863934,
+        "text": "Booking 863934 from MAD to AMS arrived with a damaged pallet. Please advise.",
+        "expected_action": "claim"
     },
     {
         "email_id": 8,
-        "text": "Please update booking 12809: new weight 1360 kg, same route AMS to BCN.",
-        "expected_action": "booking_change"
+        "booking_id": null,
+        "text": "Hello, could you quote 568 kg from LGW to CPH?",
+        "expected_action": "quote_request"
     },
     {
         "email_id": 9,
-        "text": "Hello, could you quote 1305 kg from CPH to MAD?",
-        "expected_action": "quote_request"
+        "booking_id": 918011,
+        "text": "Booking 918011 from LIS to MAD arrived with a damaged pallet. Please advise.",
+        "expected_action": "claim"
     },
     {
         "email_id": 10,
-        "text": "Booking 12805 from BRU to FRA arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
-    },
-    {
-        "email_id": 11,
-        "text": "Booking 12785 from VIE to MUC arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
-    },
-    {
-        "email_id": 12,
-        "text": "Please update booking 12788: new weight 932 kg, same route LGW to FRA.",
+        "booking_id": 532322,
+        "text": "Please update booking 532322: new weight 911 kg, same route DUB to VIE.",
         "expected_action": "booking_change"
     },
     {
-        "email_id": 13,
-        "text": "Hello, could you quote 2209 kg from FRA to BCN?",
+        "email_id": 11,
+        "booking_id": null,
+        "text": "Hello, could you quote 1587 kg from BRU to LIS?",
         "expected_action": "quote_request"
+    },
+    {
+        "email_id": 12,
+        "booking_id": 950132,
+        "text": "Booking 950132 from MUC to FRA arrived with a damaged pallet. Please advise.",
+        "expected_action": "claim"
+    },
+    {
+        "email_id": 13,
+        "booking_id": 750810,
+        "text": "Please update booking 750810: new weight 1459 kg, same route LGW to DUB.",
+        "expected_action": "booking_change"
     },
     {
         "email_id": 14,
-        "text": "Booking 12784 from MXP to OSL arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
-    },
-    {
-        "email_id": 15,
-        "text": "Hello, could you quote 824 kg from BRU to AMS?",
+        "booking_id": null,
+        "text": "Hello, could you quote 2261 kg from MAD to FCO?",
         "expected_action": "quote_request"
     },
     {
-        "email_id": 16,
-        "text": "Booking 12787 from CDG to FRA arrived with a damaged pallet. Please advise.",
+        "email_id": 15,
+        "booking_id": 466643,
+        "text": "Booking 466643 from ZRH to BRU arrived with a damaged pallet. Please advise.",
         "expected_action": "claim"
     },
     {
+        "email_id": 16,
+        "booking_id": 447235,
+        "text": "Please update booking 447235: new weight 753 kg, same route LHR to MUC.",
+        "expected_action": "booking_change"
+    },
+    {
         "email_id": 17,
-        "text": "Please update booking 12802: new weight 1239 kg, same route ATH to LHR.",
+        "booking_id": 378361,
+        "text": "Please update booking 378361: new weight 1280 kg, same route LIS to MUC.",
         "expected_action": "booking_change"
     },
     {
         "email_id": 18,
-        "text": "Please update booking 12807: new weight 1781 kg, same route DUB to MAD.",
-        "expected_action": "booking_change"
-    },
-    {
-        "email_id": 19,
-        "text": "Booking 12810 from IST to LHR arrived with a damaged pallet. Please advise.",
+        "booking_id": 221263,
+        "text": "Booking 221263 from LIS to AMS arrived with a damaged pallet. Please advise.",
         "expected_action": "claim"
     },
     {
+        "email_id": 19,
+        "booking_id": 373903,
+        "text": "Please update booking 373903: new weight 1171 kg, same route LHR to OSL.",
+        "expected_action": "booking_change"
+    },
+    {
         "email_id": 20,
-        "text": "Booking 12792 from WAW to FRA arrived with a damaged pallet. Please advise.",
+        "booking_id": 924629,
+        "text": "Booking 924629 from FCO to CDG arrived with a damaged pallet. Please advise.",
         "expected_action": "claim"
     },
     {
         "email_id": 21,
-        "text": "Booking 12810 from LGW to HEL arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
+        "booking_id": 750810,
+        "text": "Please update booking 750810: new weight 786 kg, same route LGW to VIE.",
+        "expected_action": "booking_change"
     },
     {
         "email_id": 22,
-        "text": "Booking 12805 from LHR to BRU arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
+        "booking_id": null,
+        "text": "Hello, could you quote 1508 kg from IST to LGW?",
+        "expected_action": "quote_request"
     },
     {
         "email_id": 23,
-        "text": "Booking 12810 from MAD to VIE arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
+        "booking_id": null,
+        "text": "Hello, could you quote 2317 kg from AMS to FCO?",
+        "expected_action": "quote_request"
     },
     {
         "email_id": 24,
-        "text": "Booking 12787 from BRU to ZRH arrived with a damaged pallet. Please advise.",
+        "booking_id": 172792,
+        "text": "Booking 172792 from MAD to ZRH arrived with a damaged pallet. Please advise.",
         "expected_action": "claim"
     },
     {
         "email_id": 25,
-        "text": "Hello, could you quote 2221 kg from MAD to HEL?",
-        "expected_action": "quote_request"
+        "booking_id": 140115,
+        "text": "Booking 140115 from BRU to VIE arrived with a damaged pallet. Please advise.",
+        "expected_action": "claim"
     },
     {
         "email_id": 26,
-        "text": "Booking 12794 from MAD to OSL arrived with a damaged pallet. Please advise.",
+        "booking_id": 557592,
+        "text": "Booking 557592 from MAD to VIE arrived with a damaged pallet. Please advise.",
         "expected_action": "claim"
     },
     {
         "email_id": 27,
-        "text": "Hello, could you quote 2310 kg from VIE to AMS?",
-        "expected_action": "quote_request"
+        "booking_id": 266931,
+        "text": "Please update booking 266931: new weight 567 kg, same route OSL to VIE.",
+        "expected_action": "booking_change"
     },
     {
         "email_id": 28,
-        "text": "Booking 12807 from HEL to LHR arrived with a damaged pallet. Please advise.",
+        "booking_id": 444207,
+        "text": "Booking 444207 from LIS to BCN arrived with a damaged pallet. Please advise.",
         "expected_action": "claim"
     },
     {
         "email_id": 29,
-        "text": "Booking 12801 from LHR to CDG arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
+        "booking_id": null,
+        "text": "Hello, could you quote 1904 kg from LIS to AMS?",
+        "expected_action": "quote_request"
     },
     {
         "email_id": 30,
-        "text": "Please update booking 12808: new weight 2217 kg, same route WAW to CPH.",
+        "booking_id": 361650,
+        "text": "Please update booking 361650: new weight 1315 kg, same route BRU to LIS.",
         "expected_action": "booking_change"
     },
     {
         "email_id": 31,
-        "text": "Please update booking 12789: new weight 1670 kg, same route LHR to LIS.",
+        "booking_id": 172792,
+        "text": "Please update booking 172792: new weight 687 kg, same route BCN to AMS.",
         "expected_action": "booking_change"
     },
     {
         "email_id": 32,
-        "text": "Booking 12784 from AMS to BRU arrived with a damaged pallet. Please advise.",
+        "booking_id": 934794,
+        "text": "Booking 934794 from BCN to OSL arrived with a damaged pallet. Please advise.",
         "expected_action": "claim"
     },
     {
         "email_id": 33,
-        "text": "Please update booking 12805: new weight 2030 kg, same route HEL to BCN.",
+        "booking_id": 287241,
+        "text": "Please update booking 287241: new weight 920 kg, same route FCO to MAD.",
         "expected_action": "booking_change"
     },
     {
         "email_id": 34,
-        "text": "Hello, could you quote 1083 kg from AMS to HEL?",
+        "booking_id": null,
+        "text": "Hello, could you quote 1700 kg from BRU to BCN?",
         "expected_action": "quote_request"
     },
     {
         "email_id": 35,
-        "text": "Booking 12786 from LHR to AMS arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
+        "booking_id": null,
+        "text": "Hello, could you quote 2085 kg from FCO to DUB?",
+        "expected_action": "quote_request"
     },
     {
         "email_id": 36,
-        "text": "Booking 12810 from OSL to VIE arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
+        "booking_id": null,
+        "text": "Hello, could you quote 1067 kg from OSL to LHR?",
+        "expected_action": "quote_request"
     },
     {
         "email_id": 37,
-        "text": "Hello, could you quote 2232 kg from IST to LIS?",
+        "booking_id": null,
+        "text": "Hello, could you quote 1013 kg from MAD to BRU?",
         "expected_action": "quote_request"
     },
     {
         "email_id": 38,
-        "text": "Hello, could you quote 1712 kg from MAD to MUC?",
+        "booking_id": null,
+        "text": "Hello, could you quote 769 kg from AMS to LHR?",
         "expected_action": "quote_request"
     },
     {
         "email_id": 39,
-        "text": "Please update booking 12792: new weight 2355 kg, same route WAW to HEL.",
-        "expected_action": "booking_change"
+        "booking_id": null,
+        "text": "Hello, could you quote 1705 kg from LIS to FCO?",
+        "expected_action": "quote_request"
     },
     {
         "email_id": 40,
-        "text": "Booking 12805 from CDG to MXP arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
-    },
-    {
-        "email_id": 41,
-        "text": "Booking 12810 from ZRH to MUC arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
-    },
-    {
-        "email_id": 42,
-        "text": "Please update booking 12786: new weight 535 kg, same route ZRH to CDG.",
+        "booking_id": 360222,
+        "text": "Please update booking 360222: new weight 607 kg, same route LHR to FRA.",
         "expected_action": "booking_change"
     },
     {
+        "email_id": 41,
+        "booking_id": null,
+        "text": "Hello, could you quote 732 kg from VIE to MXP?",
+        "expected_action": "quote_request"
+    },
+    {
+        "email_id": 42,
+        "booking_id": 392136,
+        "text": "Booking 392136 from CDG to ATH arrived with a damaged pallet. Please advise.",
+        "expected_action": "claim"
+    },
+    {
         "email_id": 43,
-        "text": "Please update booking 12783: new weight 1125 kg, same route CPH to DUB.",
+        "booking_id": 526117,
+        "text": "Please update booking 526117: new weight 1425 kg, same route MXP to WAW.",
         "expected_action": "booking_change"
     },
     {
         "email_id": 44,
-        "text": "Hello, could you quote 1955 kg from MXP to VIE?",
-        "expected_action": "quote_request"
+        "booking_id": 320281,
+        "text": "Booking 320281 from FCO to OSL arrived with a damaged pallet. Please advise.",
+        "expected_action": "claim"
     },
     {
         "email_id": 45,
-        "text": "Booking 12786 from LHR to MXP arrived with a damaged pallet. Please advise.",
+        "booking_id": 172792,
+        "text": "Booking 172792 from MXP to LGW arrived with a damaged pallet. Please advise.",
         "expected_action": "claim"
     },
     {
         "email_id": 46,
-        "text": "Booking 12792 from WAW to CPH arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
+        "booking_id": null,
+        "text": "Hello, could you quote 2235 kg from IST to ATH?",
+        "expected_action": "quote_request"
     },
     {
         "email_id": 47,
-        "text": "Booking 12786 from VIE to CDG arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
+        "booking_id": 772642,
+        "text": "Please update booking 772642: new weight 1958 kg, same route VIE to AMS.",
+        "expected_action": "booking_change"
     },
     {
         "email_id": 48,
-        "text": "Please update booking 12803: new weight 1827 kg, same route FCO to WAW.",
+        "booking_id": 593554,
+        "text": "Please update booking 593554: new weight 1745 kg, same route CDG to HEL.",
         "expected_action": "booking_change"
     },
     {
         "email_id": 49,
-        "text": "Hello, could you quote 834 kg from MUC to AMS?",
+        "booking_id": null,
+        "text": "Hello, could you quote 1063 kg from CDG to MAD?",
         "expected_action": "quote_request"
     },
     {
         "email_id": 50,
-        "text": "Booking 12787 from IST to DUB arrived with a damaged pallet. Please advise.",
+        "booking_id": 220944,
+        "text": "Booking 220944 from HEL to WAW arrived with a damaged pallet. Please advise.",
         "expected_action": "claim"
     },
     {
         "email_id": 51,
-        "text": "Booking 12783 from HEL to WAW arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
+        "booking_id": 662262,
+        "text": "Please update booking 662262: new weight 1103 kg, same route ZRH to OSL.",
+        "expected_action": "booking_change"
     },
     {
         "email_id": 52,
-        "text": "Please update booking 12793: new weight 966 kg, same route MXP to CDG.",
+        "booking_id": 517821,
+        "text": "Please update booking 517821: new weight 703 kg, same route MXP to OSL.",
         "expected_action": "booking_change"
     },
     {
         "email_id": 53,
-        "text": "Hello, could you quote 630 kg from OSL to MAD?",
-        "expected_action": "quote_request"
+        "booking_id": 843215,
+        "text": "Booking 843215 from AMS to BRU arrived with a damaged pallet. Please advise.",
+        "expected_action": "claim"
     },
     {
         "email_id": 54,
-        "text": "Booking 12800 from WAW to MXP arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
+        "booking_id": null,
+        "text": "Hello, could you quote 2318 kg from VIE to CPH?",
+        "expected_action": "quote_request"
     },
     {
         "email_id": 55,
-        "text": "Please update booking 12788: new weight 1926 kg, same route CPH to ZRH.",
-        "expected_action": "booking_change"
+        "booking_id": null,
+        "text": "Hello, could you quote 2194 kg from VIE to DUB?",
+        "expected_action": "quote_request"
     },
     {
         "email_id": 56,
-        "text": "Booking 12808 from FCO to BRU arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
+        "booking_id": 557239,
+        "text": "Please update booking 557239: new weight 694 kg, same route ZRH to VIE.",
+        "expected_action": "booking_change"
     },
     {
         "email_id": 57,
-        "text": "Booking 12805 from MUC to LIS arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
+        "booking_id": 636265,
+        "text": "Please update booking 636265: new weight 1022 kg, same route VIE to DUB.",
+        "expected_action": "booking_change"
     },
     {
         "email_id": 58,
-        "text": "Hello, could you quote 1916 kg from LGW to BRU?",
-        "expected_action": "quote_request"
+        "booking_id": 799330,
+        "text": "Please update booking 799330: new weight 686 kg, same route MAD to ATH.",
+        "expected_action": "booking_change"
     },
     {
         "email_id": 59,
-        "text": "Please update booking 12802: new weight 1878 kg, same route FCO to CDG.",
-        "expected_action": "booking_change"
-    },
-    {
-        "email_id": 60,
-        "text": "Please update booking 12794: new weight 1988 kg, same route IST to VIE.",
-        "expected_action": "booking_change"
-    },
-    {
-        "email_id": 61,
-        "text": "Hello, could you quote 1867 kg from IST to LHR?",
+        "booking_id": null,
+        "text": "Hello, could you quote 697 kg from CDG to VIE?",
         "expected_action": "quote_request"
     },
     {
+        "email_id": 60,
+        "booking_id": 373903,
+        "text": "Booking 373903 from LIS to MAD arrived with a damaged pallet. Please advise.",
+        "expected_action": "claim"
+    },
+    {
+        "email_id": 61,
+        "booking_id": 333238,
+        "text": "Booking 333238 from BRU to HEL arrived with a damaged pallet. Please advise.",
+        "expected_action": "claim"
+    },
+    {
         "email_id": 62,
-        "text": "Hello, could you quote 863 kg from AMS to ZRH?",
+        "booking_id": null,
+        "text": "Hello, could you quote 2289 kg from VIE to LIS?",
         "expected_action": "quote_request"
     },
     {
         "email_id": 63,
-        "text": "Hello, could you quote 2274 kg from LGW to WAW?",
-        "expected_action": "quote_request"
+        "booking_id": 925622,
+        "text": "Booking 925622 from VIE to IST arrived with a damaged pallet. Please advise.",
+        "expected_action": "claim"
     },
     {
         "email_id": 64,
-        "text": "Booking 12791 from HEL to LGW arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
+        "booking_id": 708792,
+        "text": "Please update booking 708792: new weight 1539 kg, same route LIS to AMS.",
+        "expected_action": "booking_change"
     },
     {
         "email_id": 65,
-        "text": "Booking 12785 from DUB to LGW arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
+        "booking_id": null,
+        "text": "Hello, could you quote 959 kg from MAD to ATH?",
+        "expected_action": "quote_request"
     },
     {
         "email_id": 66,
-        "text": "Hello, could you quote 1404 kg from DUB to VIE?",
+        "booking_id": null,
+        "text": "Hello, could you quote 1252 kg from LIS to BRU?",
         "expected_action": "quote_request"
     },
     {
         "email_id": 67,
-        "text": "Please update booking 12792: new weight 2176 kg, same route BRU to OSL.",
-        "expected_action": "booking_change"
+        "booking_id": null,
+        "text": "Hello, could you quote 963 kg from MUC to WAW?",
+        "expected_action": "quote_request"
     },
     {
         "email_id": 68,
-        "text": "Booking 12797 from VIE to IST arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
-    },
-    {
-        "email_id": 69,
-        "text": "Hello, could you quote 2453 kg from CPH to BRU?",
-        "expected_action": "quote_request"
-    },
-    {
-        "email_id": 70,
-        "text": "Please update booking 12783: new weight 1867 kg, same route MAD to DUB.",
+        "booking_id": 555673,
+        "text": "Please update booking 555673: new weight 1882 kg, same route BRU to OSL.",
         "expected_action": "booking_change"
     },
     {
+        "email_id": 69,
+        "booking_id": 725550,
+        "text": "Booking 725550 from BRU to LHR arrived with a damaged pallet. Please advise.",
+        "expected_action": "claim"
+    },
+    {
+        "email_id": 70,
+        "booking_id": 125990,
+        "text": "Booking 125990 from MUC to LHR arrived with a damaged pallet. Please advise.",
+        "expected_action": "claim"
+    },
+    {
         "email_id": 71,
-        "text": "Hello, could you quote 2066 kg from LHR to DUB?",
-        "expected_action": "quote_request"
+        "booking_id": 956253,
+        "text": "Booking 956253 from LGW to DUB arrived with a damaged pallet. Please advise.",
+        "expected_action": "claim"
     },
     {
         "email_id": 72,
-        "text": "Hello, could you quote 2070 kg from ATH to IST?",
+        "booking_id": null,
+        "text": "Hello, could you quote 1846 kg from MAD to WAW?",
         "expected_action": "quote_request"
     },
     {
         "email_id": 73,
-        "text": "Booking 12809 from WAW to MXP arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
+        "booking_id": 101773,
+        "text": "Please update booking 101773: new weight 1796 kg, same route CDG to MAD.",
+        "expected_action": "booking_change"
     },
     {
         "email_id": 74,
-        "text": "Booking 12804 from HEL to MUC arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
-    },
-    {
-        "email_id": 75,
-        "text": "Hello, could you quote 1714 kg from BRU to HEL?",
+        "booking_id": null,
+        "text": "Hello, could you quote 940 kg from CDG to MXP?",
         "expected_action": "quote_request"
     },
     {
+        "email_id": 75,
+        "booking_id": 309267,
+        "text": "Please update booking 309267: new weight 822 kg, same route VIE to CPH.",
+        "expected_action": "booking_change"
+    },
+    {
         "email_id": 76,
-        "text": "Please update booking 12786: new weight 912 kg, same route WAW to CPH.",
+        "booking_id": 854377,
+        "text": "Please update booking 854377: new weight 2428 kg, same route LGW to DUB.",
         "expected_action": "booking_change"
     },
     {
         "email_id": 77,
-        "text": "Please update booking 12783: new weight 1717 kg, same route WAW to LHR.",
-        "expected_action": "booking_change"
+        "booking_id": 815198,
+        "text": "Booking 815198 from OSL to CDG arrived with a damaged pallet. Please advise.",
+        "expected_action": "claim"
     },
     {
         "email_id": 78,
-        "text": "Please update booking 12790: new weight 858 kg, same route OSL to LHR.",
-        "expected_action": "booking_change"
+        "booking_id": null,
+        "text": "Hello, could you quote 1880 kg from OSL to IST?",
+        "expected_action": "quote_request"
     },
     {
         "email_id": 79,
-        "text": "Hello, could you quote 1512 kg from CDG to DUB?",
+        "booking_id": null,
+        "text": "Hello, could you quote 1855 kg from MUC to CPH?",
         "expected_action": "quote_request"
     },
     {
         "email_id": 80,
-        "text": "Hello, could you quote 1368 kg from CDG to HEL?",
-        "expected_action": "quote_request"
-    },
-    {
-        "email_id": 81,
-        "text": "Booking 12784 from CPH to MUC arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
-    },
-    {
-        "email_id": 82,
-        "text": "Booking 12792 from WAW to LIS arrived with a damaged pallet. Please advise.",
-        "expected_action": "claim"
-    },
-    {
-        "email_id": 83,
-        "text": "Hello, could you quote 1760 kg from BCN to CPH?",
-        "expected_action": "quote_request"
-    },
-    {
-        "email_id": 84,
-        "text": "Please update booking 12805: new weight 2070 kg, same route OSL to BRU.",
+        "booking_id": 444207,
+        "text": "Please update booking 444207: new weight 1348 kg, same route ATH to OSL.",
         "expected_action": "booking_change"
     },
     {
-        "email_id": 85,
-        "text": "Booking 12799 from BCN to HEL arrived with a damaged pallet. Please advise.",
+        "email_id": 81,
+        "booking_id": 750810,
+        "text": "Please update booking 750810: new weight 1206 kg, same route BCN to MXP.",
+        "expected_action": "booking_change"
+    },
+    {
+        "email_id": 82,
+        "booking_id": 221263,
+        "text": "Please update booking 221263: new weight 1889 kg, same route AMS to LGW.",
+        "expected_action": "booking_change"
+    },
+    {
+        "email_id": 83,
+        "booking_id": 636265,
+        "text": "Booking 636265 from ATH to MXP arrived with a damaged pallet. Please advise.",
         "expected_action": "claim"
     },
     {
+        "email_id": 84,
+        "booking_id": null,
+        "text": "Hello, could you quote 1727 kg from FCO to ZRH?",
+        "expected_action": "quote_request"
+    },
+    {
+        "email_id": 85,
+        "booking_id": null,
+        "text": "Hello, could you quote 1117 kg from LHR to BCN?",
+        "expected_action": "quote_request"
+    },
+    {
         "email_id": 86,
-        "text": "Hello, could you quote 517 kg from ATH to DUB?",
+        "booking_id": null,
+        "text": "Hello, could you quote 1092 kg from MAD to MUC?",
         "expected_action": "quote_request"
     },
     {
         "email_id": 87,
-        "text": "Please update booking 12796: new weight 2462 kg, same route BCN to VIE.",
+        "booking_id": 634150,
+        "text": "Please update booking 634150: new weight 2029 kg, same route AMS to LHR.",
         "expected_action": "booking_change"
     },
     {
         "email_id": 88,
-        "text": "Hello, could you quote 1719 kg from ZRH to CDG?",
-        "expected_action": "quote_request"
+        "booking_id": 960394,
+        "text": "Please update booking 960394: new weight 1590 kg, same route FRA to MAD.",
+        "expected_action": "booking_change"
     },
     {
         "email_id": 89,
-        "text": "Booking 12792 from HEL to VIE arrived with a damaged pallet. Please advise.",
+        "booking_id": 373903,
+        "text": "Booking 373903 from FCO to MXP arrived with a damaged pallet. Please advise.",
         "expected_action": "claim"
     },
     {
         "email_id": 90,
-        "text": "Please update booking 12805: new weight 2322 kg, same route VIE to BRU.",
-        "expected_action": "booking_change"
+        "booking_id": 338651,
+        "text": "Booking 338651 from LIS to CDG arrived with a damaged pallet. Please advise.",
+        "expected_action": "claim"
     },
     {
         "email_id": 91,
-        "text": "Please update booking 12783: new weight 1270 kg, same route LIS to AMS.",
-        "expected_action": "booking_change"
+        "booking_id": 934794,
+        "text": "Booking 934794 from IST to VIE arrived with a damaged pallet. Please advise.",
+        "expected_action": "claim"
     },
     {
         "email_id": 92,
-        "text": "Please update booking 12793: new weight 937 kg, same route LIS to BRU.",
-        "expected_action": "booking_change"
+        "booking_id": null,
+        "text": "Hello, could you quote 1379 kg from DUB to WAW?",
+        "expected_action": "quote_request"
     },
     {
         "email_id": 93,
-        "text": "Booking 12809 from BRU to MUC arrived with a damaged pallet. Please advise.",
+        "booking_id": 835343,
+        "text": "Booking 835343 from ZRH to VIE arrived with a damaged pallet. Please advise.",
         "expected_action": "claim"
     },
     {
         "email_id": 94,
-        "text": "Hello, could you quote 725 kg from FRA to BRU?",
-        "expected_action": "quote_request"
-    },
-    {
-        "email_id": 95,
-        "text": "Hello, could you quote 512 kg from HEL to AMS?",
-        "expected_action": "quote_request"
-    },
-    {
-        "email_id": 96,
-        "text": "Please update booking 12804: new weight 1300 kg, same route FRA to MXP.",
+        "booking_id": 285652,
+        "text": "Please update booking 285652: new weight 2141 kg, same route LHR to DUB.",
         "expected_action": "booking_change"
     },
     {
+        "email_id": 95,
+        "booking_id": 918011,
+        "text": "Booking 918011 from CPH to LIS arrived with a damaged pallet. Please advise.",
+        "expected_action": "claim"
+    },
+    {
+        "email_id": 96,
+        "booking_id": null,
+        "text": "Hello, could you quote 1706 kg from FCO to VIE?",
+        "expected_action": "quote_request"
+    },
+    {
         "email_id": 97,
-        "text": "Please update booking 12786: new weight 2264 kg, same route WAW to CPH.",
+        "booking_id": 338651,
+        "text": "Please update booking 338651: new weight 2282 kg, same route MXP to CDG.",
         "expected_action": "booking_change"
     },
     {
         "email_id": 98,
-        "text": "Please update booking 12787: new weight 1191 kg, same route FCO to MAD.",
+        "booking_id": 333238,
+        "text": "Please update booking 333238: new weight 2095 kg, same route DUB to FCO.",
         "expected_action": "booking_change"
     },
     {
         "email_id": 99,
-        "text": "Hello, could you quote 775 kg from ATH to BRU?",
+        "booking_id": null,
+        "text": "Hello, could you quote 1796 kg from CDG to MXP?",
         "expected_action": "quote_request"
     }
 ]

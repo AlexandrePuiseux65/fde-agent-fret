@@ -1,602 +1,602 @@
 [
     {
-        "origin": "DUB",
-        "destination": "BCN",
-        "airline": "Eurowings",
-        "price_per_unit": 1
+        "origin": "HEL",
+        "destination": "AMS",
+        "airline": "Ryanair",
+        "price_per_unit": 5
+    },
+    {
+        "origin": "FCO",
+        "destination": "HEL",
+        "airline": "Air France",
+        "price_per_unit": 2
+    },
+    {
+        "origin": "BRU",
+        "destination": "CDG",
+        "airline": "Aegean Airlines",
+        "price_per_unit": 7
     },
     {
         "origin": "IST",
-        "destination": "LGW",
-        "airline": "ITA Airways",
-        "price_per_unit": 6
+        "destination": "LHR",
+        "airline": "easyJet",
+        "price_per_unit": 4
+    },
+    {
+        "origin": "FCO",
+        "destination": "MXP",
+        "airline": "Brussels Airlines",
+        "price_per_unit": 1
+    },
+    {
+        "origin": "BRU",
+        "destination": "BCN",
+        "airline": "Eurowings",
+        "price_per_unit": 9
     },
     {
         "origin": "VIE",
-        "destination": "MUC",
-        "airline": "KLM",
-        "price_per_unit": 7
-    },
-    {
-        "origin": "IST",
-        "destination": "LHR",
-        "airline": "Brussels Airlines",
-        "price_per_unit": 9
-    },
-    {
-        "origin": "IST",
-        "destination": "CPH",
-        "airline": "Jet2",
-        "price_per_unit": 3
-    },
-    {
-        "origin": "HEL",
-        "destination": "CDG",
-        "airline": "Finnair",
-        "price_per_unit": 4
-    },
-    {
-        "origin": "FCO",
-        "destination": "LHR",
-        "airline": "Brussels Airlines",
-        "price_per_unit": 8
-    },
-    {
-        "origin": "LHR",
-        "destination": "CDG",
-        "airline": "ITA Airways",
-        "price_per_unit": 6
-    },
-    {
-        "origin": "WAW",
-        "destination": "MXP",
-        "airline": "Austrian Airlines",
-        "price_per_unit": 1
-    },
-    {
-        "origin": "ATH",
-        "destination": "LGW",
-        "airline": "Turkish Airlines",
-        "price_per_unit": 9
-    },
-    {
-        "origin": "HEL",
-        "destination": "CDG",
-        "airline": "Aegean Airlines",
-        "price_per_unit": 9
-    },
-    {
-        "origin": "BCN",
-        "destination": "WAW",
-        "airline": "Lufthansa",
-        "price_per_unit": 9
-    },
-    {
-        "origin": "FRA",
-        "destination": "DUB",
-        "airline": "ITA Airways",
-        "price_per_unit": 7
-    },
-    {
-        "origin": "FRA",
-        "destination": "BCN",
-        "airline": "Pegasus Airlines",
-        "price_per_unit": 1
-    },
-    {
-        "origin": "DUB",
-        "destination": "FRA",
+        "destination": "FCO",
         "airline": "Aer Lingus",
         "price_per_unit": 5
     },
     {
-        "origin": "ATH",
-        "destination": "CPH",
-        "airline": "ITA Airways",
-        "price_per_unit": 6
-    },
-    {
-        "origin": "MXP",
-        "destination": "IST",
-        "airline": "TAP Air Portugal",
-        "price_per_unit": 6
-    },
-    {
-        "origin": "BRU",
+        "origin": "LHR",
         "destination": "FRA",
-        "airline": "Austrian Airlines",
+        "airline": "Eurowings",
+        "price_per_unit": 7
+    },
+    {
+        "origin": "DUB",
+        "destination": "MUC",
+        "airline": "Air France",
+        "price_per_unit": 4
+    },
+    {
+        "origin": "DUB",
+        "destination": "AMS",
+        "airline": "easyJet",
+        "price_per_unit": 7
+    },
+    {
+        "origin": "AMS",
+        "destination": "LIS",
+        "airline": "ITA Airways",
+        "price_per_unit": 5
+    },
+    {
+        "origin": "IST",
+        "destination": "CPH",
+        "airline": "LOT Polish Airlines",
         "price_per_unit": 2
     },
     {
-        "origin": "BCN",
-        "destination": "VIE",
-        "airline": "SAS",
+        "origin": "ZRH",
+        "destination": "CDG",
+        "airline": "LOT Polish Airlines",
+        "price_per_unit": 5
+    },
+    {
+        "origin": "HEL",
+        "destination": "OSL",
+        "airline": "ITA Airways",
+        "price_per_unit": 4
+    },
+    {
+        "origin": "CDG",
+        "destination": "IST",
+        "airline": "Air Europa",
         "price_per_unit": 4
     },
     {
         "origin": "LGW",
-        "destination": "LIS",
-        "airline": "British Airways",
-        "price_per_unit": 7
+        "destination": "CDG",
+        "airline": "Wizz Air",
+        "price_per_unit": 2
     },
     {
         "origin": "ZRH",
-        "destination": "DUB",
-        "airline": "Pegasus Airlines",
+        "destination": "MUC",
+        "airline": "Aer Lingus",
         "price_per_unit": 6
     },
     {
-        "origin": "IST",
-        "destination": "DUB",
-        "airline": "Aegean Airlines",
-        "price_per_unit": 3
-    },
-    {
-        "origin": "FCO",
-        "destination": "HEL",
-        "airline": "SWISS",
-        "price_per_unit": 4
-    },
-    {
-        "origin": "OSL",
-        "destination": "FRA",
-        "airline": "ITA Airways",
-        "price_per_unit": 3
-    },
-    {
-        "origin": "MAD",
-        "destination": "VIE",
-        "airline": "Lufthansa",
-        "price_per_unit": 4
-    },
-    {
-        "origin": "MXP",
-        "destination": "DUB",
-        "airline": "Eurowings",
-        "price_per_unit": 1
-    },
-    {
-        "origin": "MAD",
-        "destination": "LGW",
-        "airline": "Finnair",
-        "price_per_unit": 6
-    },
-    {
-        "origin": "CPH",
-        "destination": "FCO",
-        "airline": "Ryanair",
-        "price_per_unit": 5
-    },
-    {
-        "origin": "LHR",
-        "destination": "CPH",
-        "airline": "easyJet",
-        "price_per_unit": 6
-    },
-    {
-        "origin": "IST",
-        "destination": "AMS",
+        "origin": "FRA",
+        "destination": "LIS",
         "airline": "ITA Airways",
         "price_per_unit": 4
-    },
-    {
-        "origin": "ATH",
-        "destination": "LGW",
-        "airline": "SAS",
-        "price_per_unit": 5
-    },
-    {
-        "origin": "WAW",
-        "destination": "HEL",
-        "airline": "Turkish Airlines",
-        "price_per_unit": 5
     },
     {
         "origin": "MUC",
-        "destination": "MXP",
-        "airline": "Eurowings",
-        "price_per_unit": 5
-    },
-    {
-        "origin": "AMS",
-        "destination": "OSL",
-        "airline": "LOT Polish Airlines",
-        "price_per_unit": 8
-    },
-    {
-        "origin": "LGW",
-        "destination": "LIS",
-        "airline": "Wizz Air",
-        "price_per_unit": 4
-    },
-    {
-        "origin": "OSL",
-        "destination": "LGW",
-        "airline": "ITA Airways",
-        "price_per_unit": 8
-    },
-    {
-        "origin": "MXP",
-        "destination": "BRU",
-        "airline": "Pegasus Airlines",
-        "price_per_unit": 6
+        "destination": "CDG",
+        "airline": "Brussels Airlines",
+        "price_per_unit": 3
     },
     {
         "origin": "BRU",
-        "destination": "MAD",
-        "airline": "SAS",
-        "price_per_unit": 6
-    },
-    {
-        "origin": "MXP",
-        "destination": "CDG",
-        "airline": "Wizz Air",
-        "price_per_unit": 6
-    },
-    {
-        "origin": "AMS",
-        "destination": "LIS",
-        "airline": "Ryanair",
-        "price_per_unit": 8
-    },
-    {
-        "origin": "DUB",
-        "destination": "OSL",
-        "airline": "Aegean Airlines",
-        "price_per_unit": 8
-    },
-    {
-        "origin": "HEL",
-        "destination": "OSL",
-        "airline": "British Airways",
-        "price_per_unit": 1
-    },
-    {
-        "origin": "LIS",
         "destination": "FCO",
-        "airline": "KLM",
-        "price_per_unit": 9
-    },
-    {
-        "origin": "DUB",
-        "destination": "FRA",
-        "airline": "Vueling",
-        "price_per_unit": 8
-    },
-    {
-        "origin": "HEL",
-        "destination": "LGW",
-        "airline": "Norwegian Air Shuttle",
-        "price_per_unit": 8
-    },
-    {
-        "origin": "BCN",
-        "destination": "OSL",
-        "airline": "Aegean Airlines",
-        "price_per_unit": 7
-    },
-    {
-        "origin": "IST",
-        "destination": "ATH",
-        "airline": "Pegasus Airlines",
-        "price_per_unit": 9
-    },
-    {
-        "origin": "FRA",
-        "destination": "CDG",
-        "airline": "Air Europa",
-        "price_per_unit": 8
-    },
-    {
-        "origin": "IST",
-        "destination": "CPH",
-        "airline": "easyJet",
-        "price_per_unit": 3
-    },
-    {
-        "origin": "CDG",
-        "destination": "VIE",
         "airline": "British Airways",
-        "price_per_unit": 3
-    },
-    {
-        "origin": "MAD",
-        "destination": "BRU",
-        "airline": "Aer Lingus",
         "price_per_unit": 8
     },
     {
         "origin": "ZRH",
-        "destination": "LIS",
-        "airline": "Air France",
-        "price_per_unit": 1
-    },
-    {
-        "origin": "ATH",
-        "destination": "CPH",
-        "airline": "Eurowings",
-        "price_per_unit": 6
-    },
-    {
-        "origin": "LGW",
-        "destination": "LIS",
-        "airline": "Austrian Airlines",
-        "price_per_unit": 4
-    },
-    {
-        "origin": "CPH",
-        "destination": "IST",
-        "airline": "British Airways",
-        "price_per_unit": 3
-    },
-    {
-        "origin": "MAD",
-        "destination": "AMS",
-        "airline": "Austrian Airlines",
-        "price_per_unit": 8
+        "destination": "MUC",
+        "airline": "Norwegian Air Shuttle",
+        "price_per_unit": 9
     },
     {
         "origin": "FCO",
-        "destination": "ZRH",
-        "airline": "Air France",
+        "destination": "DUB",
+        "airline": "Pegasus Airlines",
+        "price_per_unit": 1
+    },
+    {
+        "origin": "FCO",
+        "destination": "IST",
+        "airline": "SWISS",
+        "price_per_unit": 7
+    },
+    {
+        "origin": "MUC",
+        "destination": "CDG",
+        "airline": "KLM",
         "price_per_unit": 6
     },
     {
-        "origin": "LHR",
-        "destination": "OSL",
-        "airline": "SAS",
-        "price_per_unit": 5
-    },
-    {
-        "origin": "CDG",
-        "destination": "FCO",
-        "airline": "Brussels Airlines",
-        "price_per_unit": 5
-    },
-    {
-        "origin": "FRA",
-        "destination": "DUB",
-        "airline": "Jet2",
-        "price_per_unit": 7
-    },
-    {
-        "origin": "DUB",
-        "destination": "VIE",
-        "airline": "Pegasus Airlines",
-        "price_per_unit": 2
-    },
-    {
-        "origin": "ZRH",
-        "destination": "WAW",
-        "airline": "Air Europa",
-        "price_per_unit": 2
-    },
-    {
         "origin": "BCN",
-        "destination": "FCO",
+        "destination": "ATH",
         "airline": "Vueling",
-        "price_per_unit": 7
-    },
-    {
-        "origin": "MXP",
-        "destination": "AMS",
-        "airline": "SWISS",
-        "price_per_unit": 2
-    },
-    {
-        "origin": "LIS",
-        "destination": "ZRH",
-        "airline": "easyJet",
         "price_per_unit": 8
     },
     {
-        "origin": "BCN",
-        "destination": "CDG",
-        "airline": "Turkish Airlines",
+        "origin": "MAD",
+        "destination": "MUC",
+        "airline": "Air France",
+        "price_per_unit": 4
+    },
+    {
+        "origin": "BRU",
+        "destination": "HEL",
+        "airline": "Iberia",
+        "price_per_unit": 7
+    },
+    {
+        "origin": "WAW",
+        "destination": "ZRH",
+        "airline": "ITA Airways",
         "price_per_unit": 4
     },
     {
         "origin": "MAD",
-        "destination": "HEL",
-        "airline": "TAP Air Portugal",
-        "price_per_unit": 4
-    },
-    {
-        "origin": "LGW",
-        "destination": "DUB",
-        "airline": "Ryanair",
-        "price_per_unit": 1
-    },
-    {
-        "origin": "HEL",
-        "destination": "CDG",
-        "airline": "Air Europa",
+        "destination": "MXP",
+        "airline": "Austrian Airlines",
         "price_per_unit": 2
     },
     {
-        "origin": "BCN",
-        "destination": "FRA",
-        "airline": "Finnair",
-        "price_per_unit": 8
+        "origin": "IST",
+        "destination": "AMS",
+        "airline": "Air France",
+        "price_per_unit": 3
     },
     {
-        "origin": "LHR",
-        "destination": "VIE",
-        "airline": "Vueling",
+        "origin": "VIE",
+        "destination": "OSL",
+        "airline": "easyJet",
+        "price_per_unit": 7
+    },
+    {
+        "origin": "ZRH",
+        "destination": "OSL",
+        "airline": "Aer Lingus",
         "price_per_unit": 9
     },
     {
-        "origin": "ATH",
-        "destination": "FCO",
+        "origin": "MUC",
+        "destination": "BRU",
+        "airline": "Ryanair",
+        "price_per_unit": 2
+    },
+    {
+        "origin": "BRU",
+        "destination": "MUC",
+        "airline": "Pegasus Airlines",
+        "price_per_unit": 6
+    },
+    {
+        "origin": "AMS",
+        "destination": "LGW",
         "airline": "TAP Air Portugal",
         "price_per_unit": 3
     },
     {
-        "origin": "FRA",
-        "destination": "MXP",
-        "airline": "Brussels Airlines",
+        "origin": "CPH",
+        "destination": "LHR",
+        "airline": "Jet2",
         "price_per_unit": 5
+    },
+    {
+        "origin": "MXP",
+        "destination": "FRA",
+        "airline": "Finnair",
+        "price_per_unit": 2
+    },
+    {
+        "origin": "HEL",
+        "destination": "LGW",
+        "airline": "Norwegian Air Shuttle",
+        "price_per_unit": 9
+    },
+    {
+        "origin": "OSL",
+        "destination": "BCN",
+        "airline": "Air France",
+        "price_per_unit": 6
     },
     {
         "origin": "FRA",
         "destination": "BRU",
-        "airline": "Austrian Airlines",
+        "airline": "Pegasus Airlines",
+        "price_per_unit": 9
+    },
+    {
+        "origin": "LHR",
+        "destination": "OSL",
+        "airline": "SWISS",
+        "price_per_unit": 8
+    },
+    {
+        "origin": "LHR",
+        "destination": "AMS",
+        "airline": "ITA Airways",
+        "price_per_unit": 5
+    },
+    {
+        "origin": "FCO",
+        "destination": "IST",
+        "airline": "Wizz Air",
+        "price_per_unit": 2
+    },
+    {
+        "origin": "CDG",
+        "destination": "ATH",
+        "airline": "easyJet",
+        "price_per_unit": 9
+    },
+    {
+        "origin": "MAD",
+        "destination": "HEL",
+        "airline": "Air Europa",
         "price_per_unit": 8
     },
     {
         "origin": "BRU",
-        "destination": "MAD",
-        "airline": "Turkish Airlines",
-        "price_per_unit": 3
-    },
-    {
-        "origin": "ZRH",
-        "destination": "MAD",
-        "airline": "British Airways",
-        "price_per_unit": 1
-    },
-    {
-        "origin": "DUB",
-        "destination": "CDG",
-        "airline": "Finnair",
-        "price_per_unit": 5
-    },
-    {
-        "origin": "OSL",
-        "destination": "MXP",
-        "airline": "Air Europa",
-        "price_per_unit": 3
-    },
-    {
-        "origin": "ATH",
-        "destination": "CDG",
-        "airline": "LOT Polish Airlines",
-        "price_per_unit": 1
-    },
-    {
-        "origin": "AMS",
-        "destination": "LIS",
-        "airline": "Eurowings",
-        "price_per_unit": 2
-    },
-    {
-        "origin": "LIS",
-        "destination": "WAW",
-        "airline": "Finnair",
-        "price_per_unit": 9
-    },
-    {
-        "origin": "AMS",
-        "destination": "MUC",
-        "airline": "Air Europa",
-        "price_per_unit": 6
-    },
-    {
-        "origin": "OSL",
-        "destination": "HEL",
-        "airline": "TAP Air Portugal",
-        "price_per_unit": 6
-    },
-    {
-        "origin": "LHR",
-        "destination": "MXP",
-        "airline": "Norwegian Air Shuttle",
-        "price_per_unit": 6
-    },
-    {
-        "origin": "FRA",
-        "destination": "BRU",
+        "destination": "FRA",
         "airline": "Iberia",
         "price_per_unit": 9
     },
     {
-        "origin": "LIS",
-        "destination": "CPH",
-        "airline": "Lufthansa",
+        "origin": "OSL",
+        "destination": "VIE",
+        "airline": "KLM",
+        "price_per_unit": 9
+    },
+    {
+        "origin": "BCN",
+        "destination": "LGW",
+        "airline": "Vueling",
+        "price_per_unit": 6
+    },
+    {
+        "origin": "CPH",
+        "destination": "MXP",
+        "airline": "Aer Lingus",
         "price_per_unit": 2
     },
     {
-        "origin": "MAD",
+        "origin": "FCO",
+        "destination": "HEL",
+        "airline": "easyJet",
+        "price_per_unit": 6
+    },
+    {
+        "origin": "LHR",
+        "destination": "WAW",
+        "airline": "LOT Polish Airlines",
+        "price_per_unit": 4
+    },
+    {
+        "origin": "WAW",
         "destination": "FCO",
+        "airline": "Ryanair",
+        "price_per_unit": 2
+    },
+    {
+        "origin": "HEL",
+        "destination": "IST",
+        "airline": "Wizz Air",
+        "price_per_unit": 2
+    },
+    {
+        "origin": "IST",
+        "destination": "DUB",
         "airline": "easyJet",
         "price_per_unit": 9
     },
     {
-        "origin": "LIS",
-        "destination": "AMS",
-        "airline": "Finnair",
+        "origin": "FCO",
+        "destination": "MUC",
+        "airline": "Air Europa",
         "price_per_unit": 8
     },
     {
-        "origin": "HEL",
-        "destination": "CDG",
-        "airline": "Finnair",
+        "origin": "BCN",
+        "destination": "BRU",
+        "airline": "Air France",
         "price_per_unit": 8
+    },
+    {
+        "origin": "FCO",
+        "destination": "ATH",
+        "airline": "TAP Air Portugal",
+        "price_per_unit": 4
+    },
+    {
+        "origin": "AMS",
+        "destination": "HEL",
+        "airline": "Air Europa",
+        "price_per_unit": 7
+    },
+    {
+        "origin": "LIS",
+        "destination": "VIE",
+        "airline": "TAP Air Portugal",
+        "price_per_unit": 8
+    },
+    {
+        "origin": "IST",
+        "destination": "AMS",
+        "airline": "Lufthansa",
+        "price_per_unit": 7
+    },
+    {
+        "origin": "DUB",
+        "destination": "AMS",
+        "airline": "Wizz Air",
+        "price_per_unit": 4
+    },
+    {
+        "origin": "BCN",
+        "destination": "BRU",
+        "airline": "Aer Lingus",
+        "price_per_unit": 3
+    },
+    {
+        "origin": "VIE",
+        "destination": "FRA",
+        "airline": "Iberia",
+        "price_per_unit": 8
+    },
+    {
+        "origin": "FCO",
+        "destination": "CDG",
+        "airline": "Aer Lingus",
+        "price_per_unit": 9
+    },
+    {
+        "origin": "AMS",
+        "destination": "IST",
+        "airline": "Norwegian Air Shuttle",
+        "price_per_unit": 9
+    },
+    {
+        "origin": "LHR",
+        "destination": "CDG",
+        "airline": "Pegasus Airlines",
+        "price_per_unit": 4
+    },
+    {
+        "origin": "FRA",
+        "destination": "VIE",
+        "airline": "Austrian Airlines",
+        "price_per_unit": 8
+    },
+    {
+        "origin": "BCN",
+        "destination": "ZRH",
+        "airline": "Lufthansa",
+        "price_per_unit": 3
+    },
+    {
+        "origin": "ZRH",
+        "destination": "LHR",
+        "airline": "Vueling",
+        "price_per_unit": 5
+    },
+    {
+        "origin": "CPH",
+        "destination": "LGW",
+        "airline": "TAP Air Portugal",
+        "price_per_unit": 9
     },
     {
         "origin": "ATH",
         "destination": "MAD",
-        "airline": "Norwegian Air Shuttle",
-        "price_per_unit": 8
-    },
-    {
-        "origin": "HEL",
-        "destination": "MAD",
-        "airline": "ITA Airways",
+        "airline": "KLM",
         "price_per_unit": 5
     },
     {
-        "origin": "MAD",
+        "origin": "BCN",
+        "destination": "IST",
+        "airline": "Aegean Airlines",
+        "price_per_unit": 9
+    },
+    {
+        "origin": "IST",
         "destination": "DUB",
         "airline": "Lufthansa",
+        "price_per_unit": 1
+    },
+    {
+        "origin": "WAW",
+        "destination": "ATH",
+        "airline": "Finnair",
+        "price_per_unit": 9
+    },
+    {
+        "origin": "FRA",
+        "destination": "IST",
+        "airline": "Finnair",
+        "price_per_unit": 2
+    },
+    {
+        "origin": "FRA",
+        "destination": "CDG",
+        "airline": "Brussels Airlines",
+        "price_per_unit": 2
+    },
+    {
+        "origin": "FCO",
+        "destination": "ZRH",
+        "airline": "Turkish Airlines",
         "price_per_unit": 4
     },
     {
         "origin": "WAW",
-        "destination": "IST",
+        "destination": "OSL",
         "airline": "Lufthansa",
         "price_per_unit": 2
     },
     {
-        "origin": "MUC",
-        "destination": "FCO",
-        "airline": "Aer Lingus",
-        "price_per_unit": 7
-    },
-    {
-        "origin": "WAW",
-        "destination": "ZRH",
-        "airline": "Jet2",
-        "price_per_unit": 5
-    },
-    {
-        "origin": "AMS",
-        "destination": "MAD",
-        "airline": "LOT Polish Airlines",
-        "price_per_unit": 3
+        "origin": "VIE",
+        "destination": "WAW",
+        "airline": "Aegean Airlines",
+        "price_per_unit": 9
     },
     {
         "origin": "DUB",
-        "destination": "OSL",
-        "airline": "SAS",
-        "price_per_unit": 4
+        "destination": "MUC",
+        "airline": "KLM",
+        "price_per_unit": 6
     },
     {
-        "origin": "ATH",
-        "destination": "DUB",
-        "airline": "Austrian Airlines",
+        "origin": "FCO",
+        "destination": "MUC",
+        "airline": "Vueling",
+        "price_per_unit": 3
+    },
+    {
+        "origin": "HEL",
+        "destination": "LGW",
+        "airline": "Aer Lingus",
+        "price_per_unit": 6
+    },
+    {
+        "origin": "CDG",
+        "destination": "LHR",
+        "airline": "Aer Lingus",
+        "price_per_unit": 2
+    },
+    {
+        "origin": "CDG",
+        "destination": "BRU",
+        "airline": "KLM",
+        "price_per_unit": 9
+    },
+    {
+        "origin": "MUC",
+        "destination": "MAD",
+        "airline": "ITA Airways",
+        "price_per_unit": 2
+    },
+    {
+        "origin": "FCO",
+        "destination": "LIS",
+        "airline": "SAS",
+        "price_per_unit": 3
+    },
+    {
+        "origin": "CPH",
+        "destination": "BRU",
+        "airline": "Eurowings",
+        "price_per_unit": 5
+    },
+    {
+        "origin": "OSL",
+        "destination": "MXP",
+        "airline": "Ryanair",
         "price_per_unit": 9
     },
     {
         "origin": "LGW",
-        "destination": "FCO",
-        "airline": "Norwegian Air Shuttle",
-        "price_per_unit": 3
+        "destination": "AMS",
+        "airline": "Air France",
+        "price_per_unit": 5
+    },
+    {
+        "origin": "AMS",
+        "destination": "HEL",
+        "airline": "Jet2",
+        "price_per_unit": 9
     },
     {
         "origin": "MAD",
-        "destination": "AMS",
+        "destination": "MUC",
+        "airline": "SAS",
+        "price_per_unit": 4
+    },
+    {
+        "origin": "DUB",
+        "destination": "BCN",
+        "airline": "Air Europa",
+        "price_per_unit": 5
+    },
+    {
+        "origin": "MXP",
+        "destination": "ATH",
+        "airline": "Iberia",
+        "price_per_unit": 1
+    },
+    {
+        "origin": "CDG",
+        "destination": "VIE",
+        "airline": "Iberia",
+        "price_per_unit": 1
+    },
+    {
+        "origin": "LHR",
+        "destination": "DUB",
         "airline": "Pegasus Airlines",
         "price_per_unit": 3
+    },
+    {
+        "origin": "HEL",
+        "destination": "MUC",
+        "airline": "British Airways",
+        "price_per_unit": 8
+    },
+    {
+        "origin": "BRU",
+        "destination": "VIE",
+        "airline": "LOT Polish Airlines",
+        "price_per_unit": 1
+    },
+    {
+        "origin": "AMS",
+        "destination": "CDG",
+        "airline": "Eurowings",
+        "price_per_unit": 3
+    },
+    {
+        "origin": "BRU",
+        "destination": "IST",
+        "airline": "ITA Airways",
+        "price_per_unit": 9
+    },
+    {
+        "origin": "MAD",
+        "destination": "VIE",
+        "airline": "Air France",
+        "price_per_unit": 1
     }
 ]

@@ -83,7 +83,7 @@ EMAIL_TEMPLATES = {
 
 #### CODE ####
 
-def generate_emails(nb):
+def generate_emails(nb, ids):
     '''
         Create a JSON with fake email that we generate randomly.
         (Made with Claude)
@@ -92,13 +92,19 @@ def generate_emails(nb):
     for i in range(nb):
         action = random.choice(list(EMAIL_TEMPLATES))
         origin, destination = random.sample(european_airports, 2)
+        booking_id = None if action == "quote_request" else random.choice(ids)
         text = EMAIL_TEMPLATES[action].format(
             weight=random.randrange(500, 2500),
             origin=origin,
             destination=destination,
-            booking_id=12783 + random.randrange(30),
+            booking_id=booking_id,
         )
-        rows.append({"email_id": i, "text": text, "expected_action": action})
+        rows.append({
+            "email_id": i,
+            "booking_id": booking_id,
+            "text": text,
+            "expected_action": action,
+        })
     with open("./data/emails.json", "w", encoding="utf-8") as f:
         json.dump(rows, f, indent=4, ensure_ascii=False)
 
@@ -121,13 +127,14 @@ def generate_bookings(nb):
     '''
         Create a JSON with fake booking that we generate randomly.
     '''
+    ids = random.sample(range(100_000, 1_000_000), nb)
     rows = []
-    for _ in range(nb):
+    for booking_id in ids:
         origin, destination = random.sample(european_airports, 2)
         category = random.choice(list(air_freight_catalog.keys()))
         product = random.choice(air_freight_catalog[category])
         rows.append({
-            'booking_id': random.randint(100_000, 1_000_000),
+            'booking_id': booking_id,
             'shipper': random.choice(european_airlines),
             'origin': origin,
             'destination' : destination,
@@ -138,8 +145,12 @@ def generate_bookings(nb):
         })
     with open("./data/bookings.json", "w", encoding="utf-8") as f:
         json.dump(rows, f, indent=4, ensure_ascii=False)
+    
+    return [r["booking_id"] for r in rows]
 
 if __name__ == "__main__":
+    random.seed(42)
     generate_rate(100)
-    generate_bookings(100)
-    generate_emails(100)
+    ids = generate_bookings(100)
+    generate_emails(100, ids)
+    print("SUCCESS: Data generated")

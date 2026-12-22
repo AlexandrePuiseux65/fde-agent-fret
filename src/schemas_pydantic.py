@@ -47,6 +47,7 @@ class BOOKINGS(BaseModel):
 
 class EMAILS(BaseModel):
     email_id: int
+    booking_id: int | None = None
     text: str
     expected_action: Literal["quote_request", "booking_change", "claim"]
 
